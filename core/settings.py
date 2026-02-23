@@ -48,7 +48,7 @@ INSTALLED_APPS = [
 
 MIDDLEWARE = [
     'django.middleware.security.SecurityMiddleware',
-    'corsheaders.middleware.CorsMiddleware'
+    'corsheaders.middleware.CorsMiddleware',
     'django.contrib.sessions.middleware.SessionMiddleware',
     'django.middleware.common.CommonMiddleware',
     'django.middleware.csrf.CsrfViewMiddleware',
@@ -124,9 +124,9 @@ USE_TZ = True
 
 STATIC_URL = 'static/'
 
-# ==========================================
-# CONFIGURACIONES DE RUTAS ABIERTAS API
-# ==========================================
+# ========================================== #
+# CONFIGURACIONES DE RUTAS ABIERTAS API      #
+# ========================================== #
 
 # Permitir que Flutter (o cualquier frontend local) se conecte
 CORS_ALLOW_ALL_ORIGINS = True 
